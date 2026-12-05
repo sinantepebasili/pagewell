@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Pagewell</title>
+<style>
+  :root { --bg:#f7f7f4; --fg:#111111; --muted:#62625d; --line:#dadad5; --accent:#ffd500; --on-accent:#111111; --card:#ffffff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#111111; --fg:#f7f7f4; --muted:#a9a9a4; --line:#383838; --card:#1b1b1b; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font: 1.0625rem/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+  .brand { display:block; height:.5rem; width:4rem; background:var(--accent); margin:0 0 1rem; border-radius:2px; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: .5rem 0 1rem; }
+  h2 { font-size: 1.5rem; margin: 3rem 0 .25rem; padding-top: 1.5rem; border-top: 2px solid var(--fg); }
+  h3 { font-size: 1.15rem; margin: 1.75rem 0 .5rem; }
+  h4 { font-size: 1.05rem; margin: 1.25rem 0 .35rem; }
+  a { color: var(--fg); text-decoration: underline; text-decoration-color: var(--accent);
+      text-decoration-thickness: .2em; text-underline-offset: .12em; }
+  a:hover { background: var(--accent); color: var(--on-accent); }
+  a:focus-visible { outline: 3px solid var(--fg); outline-offset: 2px; border-radius: 3px; background: var(--accent); color: var(--on-accent); }
+  nav ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+  nav a { display: inline-flex; align-items: center; min-height: 44px; line-height: 1.2; padding: 0 .9rem;
+          border: 1px solid var(--fg); border-radius: 999px; text-decoration: none; }
+  nav a:hover, nav a:focus-visible { background: var(--accent); color: var(--on-accent); }
+  ul, ol { padding-left: 1.4rem; }
+  section li + li { margin-top: .35rem; }
+  .table { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; background: var(--card); }
+  th, td { text-align: left; vertical-align: top; padding: .55rem .6rem; border: 1px solid var(--line); }
+  thead th { font-weight: 600; background: var(--accent); color: var(--on-accent); }
+  tbody th { font-weight: 400; }
+  @media (max-width: 40rem) {
+    table, thead, tbody, tr, th, td { display: block; }
+    thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+    tr { border: 1px solid var(--line); border-radius: 10px; margin-bottom: .75rem; padding: .25rem 0; }
+    th, td { border: 0; }
+    tbody th { font-weight: 600; }
+    td::before { content: attr(data-label); display: block; font-size: .85rem; font-weight: 600; color: var(--muted); }
+  }
+  .top { margin-top: 1.5rem; font-size: .95rem; }
+  .links { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin-top: 1.25rem; }
+  .links a { display: inline-flex; align-items: center; min-height: 44px; }
+  .muted { color: var(--muted); }
+  @media (prefers-reduced-motion: no-preference) { a { transition: background-color .15s; } }
+</style>
+</head>
+<body>
+<main id="top">
+<span class="brand" aria-hidden="true"></span>
+<h1>Pagewell</h1>
+<section lang="en" aria-labelledby="i-en">
+<h2 id="i-en">English</h2>
+<p>Scan, read and organize your documents on your device.</p>
+<p class="links"><a href="support.html#en">Support</a><a href="privacy.html#en">Privacy Policy</a></p>
+</section>
+<section lang="de" aria-labelledby="i-de">
+<h2 id="i-de">Deutsch</h2>
+<p>Dokumente auf deinem Gerät scannen, lesen und ordnen.</p>
+<p class="links"><a href="support.html#de">Support</a><a href="privacy.html#de">Datenschutzerklärung</a></p>
+</section>
+<section lang="sv" aria-labelledby="i-sv">
+<h2 id="i-sv">Svenska</h2>
+<p>Skanna, läs och organisera dina dokument på din enhet.</p>
+<p class="links"><a href="support.html#sv">Support</a><a href="privacy.html#sv">Integritetspolicy</a></p>
+</section>
+<section lang="nb" aria-labelledby="i-nb">
+<h2 id="i-nb">Norsk</h2>
+<p>Skann, les og organiser dokumentene dine på enheten din.</p>
+<p class="links"><a href="support.html#nb">Støtte</a><a href="privacy.html#nb">Personvernerklæring</a></p>
+</section>
+<section lang="da" aria-labelledby="i-da">
+<h2 id="i-da">Dansk</h2>
+<p>Scan, læs og organiser dine dokumenter på din enhed.</p>
+<p class="links"><a href="support.html#da">Support</a><a href="privacy.html#da">Privatlivspolitik</a></p>
+</section>
+<section lang="fi" aria-labelledby="i-fi">
+<h2 id="i-fi">Suomi</h2>
+<p>Skannaa, lue ja järjestä asiakirjasi laitteellasi.</p>
+<p class="links"><a href="support.html#fi">Tuki</a><a href="privacy.html#fi">Tietosuojakäytäntö</a></p>
+</section>
+<section lang="hu" aria-labelledby="i-hu">
+<h2 id="i-hu">Magyar</h2>
+<p>Dokumentumaid beolvasása, olvasása és rendezése az eszközödön.</p>
+<p class="links"><a href="support.html#hu">Támogatás</a><a href="privacy.html#hu">Adatvédelmi nyilatkozat</a></p>
+</section>
+<section lang="tr" aria-labelledby="i-tr">
+<h2 id="i-tr">Türkçe</h2>
+<p>Belgelerini aygıtında tara, oku ve düzenle.</p>
+<p class="links"><a href="support.html#tr">Destek</a><a href="privacy.html#tr">Gizlilik Politikası</a></p>
+</section>
+</main>
+</body>
+</html>
